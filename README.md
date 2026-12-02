@@ -66,54 +66,6 @@ ai-cyber-threat-detection/
     └── simulator.py
 ```
 
-## ⚙️ Installation (Windows)
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/ai-cyber-threat-detection.git
-cd ai-cyber-threat-detection
-```
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-```
-
-### 3. Install dependencies
-
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### 4. Add a dataset
-
-Download CICIDS2017 or UNSW-NB15. Copy the extracted CSV file(s) into:
-
-```text
-data/raw/
-```
-
-Do not upload large raw datasets to GitHub. The `.gitignore` file excludes them.
-
-### 5. Train the models
-
-```bash
-python train.py
-```
-
-This creates model artifacts in `models/`. The training script prints binary classification metrics. Keep the generated model files locally; retrain after cloning.
-
-### 6. Launch the dashboard
-
-```bash
-streamlit run app.py
-```
-
-Open the local URL shown in the terminal, usually `http://localhost:8501`.
 
 ## 🧪 Demo Mode
 
@@ -131,10 +83,6 @@ The training script reports:
 - Classification report
 
 For a stronger academic evaluation, also report a confusion matrix, per-class recall, false-positive rate, and test on a separate dataset or time-based split. Avoid presenting training-set accuracy as test performance.
-
-## 🔐 Responsible Use
-
-Use this project only on networks and datasets you are authorized to monitor. The supplied benchmark datasets are for research and education. This project is a prototype and must not be treated as a production firewall, endpoint protection system, or guaranteed early-warning service.
 
 ## 🚀 Future Enhancements
 
@@ -154,7 +102,7 @@ Read each dataset's terms and cite the original dataset publication in your repo
 
 ## 👨‍💻 Author
 
-**Your Name**  
+**Bonam Rakesh**  
 AI/ML and Cybersecurity Project
 
 ## 📄 License
